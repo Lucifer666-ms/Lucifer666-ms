@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Keyur Chaudhary 👋
 
-<!--
-**Lucifer666-ms/Lucifer666-ms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student
+💻 Interested in Artificial Intelligence & Machine Learning
+🐍 Skilled in Python, Java, SQL, Flask
+📍 Bharuch, Gujarat
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Sentiment Analysis of Tweets
+* Music Library Manager
+
+## Currently Learning
+
+* Machine Learning
+* Python Development
+* Data Structures & Algorithms
+
+## Goals
+
+* Become an AI/ML Engineer
+* Build real-world AI projects
+* Gain industry experience through internships
